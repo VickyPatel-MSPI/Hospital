@@ -94,7 +94,7 @@ The report consists of **6 interactive pages**:
 
 A branded landing page with a 3D hospital illustration and navigation cards that describe each section and jump directly to it.
 
-[Home]([Images/Home.png](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Landing%20page.png)
+[Home](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Landing%20page.png)
 
 ---
 
@@ -112,7 +112,7 @@ A cross-functional summary giving hospital leadership a bird's-eye view of opera
 - 🟥 Patient Admission Summary — admitted patients, discharged count and Discharge % with progress bar
 - 📋 Upcoming Appointments (card list with doctor photos, time and date)
 
-![Overview](Images/Overview.png)
+[Overview](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Overview.png)
 
 ---
 
@@ -130,7 +130,7 @@ A patient-level profile page that follows an individual's journey from admission
 - 📊 Charges Type (bar chart — Room, Fees, Other, Medicine, Discount)
 - 📊 Medicine Quantity by Drug (bar chart)
 
-![Patient](Images/Patient.png)
+[Patient](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Patients.png)
 
 ---
 
@@ -149,7 +149,7 @@ Evaluates individual doctor performance, earnings and patient load, with an inte
 
 **Example insight:** For an ENT specialist, $17.09K in patient spend at a 10% commission rate gives $1.71K in commission earned, plus $1.45K in doctor fees across two discharged patients.
 
-![Doctor](Images/Doctor.png)
+[Doctor](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Doctor.png)
 
 ---
 
@@ -165,7 +165,7 @@ Monitors clinical operations — surgeries, lab results, bed capacity and appoin
 - 📋 Doctor's Appointments (table — doctor, patient, reason, status)
 - 🔘 Slicer: Patient name filter
 
-![Hospital](Images/Hospital.png)
+[Hospital](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Hospital.png)
 
 ---
 
@@ -182,7 +182,7 @@ Analyzes billing, salary costs and pharmacy performance.
 - 📊 Sales vs Stock by Supplier (100% stacked bar chart — MediCore Enterprises, HealthCare Supplies, MediPharm Distributors)
 - 🔘 Slicer: Month selector
 
-![Finance](Images/Finance.png)
+[Finance](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Finance.png)
 
 ---
 
@@ -210,7 +210,7 @@ The project serves as a strong portfolio piece showcasing real-world healthcare 
 
 ## Contributions
 
-Explore the Power BI dashboard for interactive visualizations: [Power BI File](#)
+Explore the Power BI dashboard for interactive visualizations: [Power BI File](https://github.com/VickyPatel-MSPI/Hospital/blob/main/Power%20Bi/Hospital.pbix)
 
 Explore the Excel file for query and data analysis: [Excel Data File](https://github.com/VickyPatel-MSPI/Hospital/tree/main/Excel%20Data)
 
