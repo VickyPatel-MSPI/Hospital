@@ -94,7 +94,7 @@ The report consists of **6 interactive pages**:
 
 A branded landing page with a 3D hospital illustration and navigation cards that describe each section and jump directly to it.
 
-![Home]([Images/Home.png](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Landing%20page.png)
+[Home]([Images/Home.png](https://raw.githubusercontent.com/VickyPatel-MSPI/Hospital/refs/heads/main/Power%20Bi/Landing%20page.png)
 
 ---
 
